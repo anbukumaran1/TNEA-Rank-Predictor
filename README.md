@@ -56,7 +56,7 @@ TNEA-Project/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/tnea-rank-predictor.git
+git clone https://github.com/anbukumaran1/TNEA-Rank-Predictor
 cd tnea-rank-predictor
 ```
 
